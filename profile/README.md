@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://qix.audio"><img src="https://raw.githubusercontent.com/QIX-Audio/.github/main/assets/qix-banner.png" alt="QIX — Factory of Sound" width="100%"></a>
+  <a href="https://qix.audio"><img src="https://raw.githubusercontent.com/QIX-Audio/.github/main/assets/qix-banner.png" alt="QIX" width="100%"></a>
 </p>
 
 # QIX — Factory of Sound
 
 ## Open Standards for a New Generation of Music Production
 
-QIX develops technologies for object-oriented music production, portable musical assets and generative sound synthesis.
+[QIX](https://qix.audio) develops technologies for object-oriented music production, portable musical assets and generative sound synthesis.
 
 Conventional music production separates musical performance, sound synthesis, signal processing and spatial behaviour into different formats and application-specific structures.
 
@@ -98,4 +98,4 @@ Follow this organization for future technical publications, developer resources 
 
 Discover our commercial products and technologies:
 
-https://qix.audio
+[QIX](https://qix.audio)
